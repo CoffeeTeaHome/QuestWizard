@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<style>
+body { font-family: 'Uncial Antiqua', serif; background: #f4e4bc; color: #3b2f23; margin: 40px; }
+h1 { text-align: center; font-style: italic; }
+p { margin: 8px 0; }
+.rule { border-top: 1px dashed #6b5b4b; margin: 16px 0; }
+</style>
+</head>
+<body>
+<h1>Древний свиток: Квест {{ quest.id }}</h1>
+<div class="rule"></div>
+<p><strong>Название:</strong> {{ quest.title }}</p>
+<p><strong>Сложность:</strong> {{ quest.difficulty }}</p>
+<p><strong>Вознаграждение:</strong> {{ quest.reward }} золотых</p>
+<p><strong>Описание:</strong> {{ quest.description }}</p>
+<p><strong>Дедлайн:</strong> {{ quest.deadline }}</p>
+<p>Дата: {{ now }}</p>
+</body>
+</html>

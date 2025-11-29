@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<style>
+body { font-family: 'Uncial Antiqua', serif; background: #f4e4bc; color: #2b1b0e; margin: 40px; }
+h1 { text-align: center; border-bottom: 2px solid #8B0000; padding-bottom: 10px; }
+p { margin: 8px 0; }
+.seal { width: 100px; height: 100px; border: 5px solid #8B0000; margin-top: 16px; }
+.meta { font-size: 12px; color: #5a4636; }
+</style>
+</head>
+<body>
+<h1>Королевский указ №{{ quest.id }}</h1>
+<p><strong>Название:</strong> {{ quest.title }}</p>
+<p><strong>Сложность:</strong> {{ quest.difficulty }}</p>
+<p><strong>Вознаграждение:</strong> {{ quest.reward }} золотых</p>
+<p><strong>Описание:</strong> {{ quest.description }}</p>
+<p><strong>Дедлайн:</strong> {{ quest.deadline }}</p>
+<p class="meta">Дата: {{ now }}</p>
+</body>
+</html>
